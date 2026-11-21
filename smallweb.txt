@@ -33255,8 +33255,7 @@ https://sylvania.bearblog.dev/feed/
 https://sylverstudios.dev/feed.xml
 https://sylvia-dev.bearblog.dev/feed/
 https://sylvia.bearblog.dev/feed/
-https://sylvia.buzz/feed
-https://sylvia.studio/feed.xml
+https://sylvia.studio/rss.xml
 https://sylvianvista.com/feed/
 https://sylvie.fyi/index.xml
 https://symbolsandsecrets.london/feed/
