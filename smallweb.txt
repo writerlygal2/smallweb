@@ -171,6 +171,7 @@ http://comicboxcommentary.blogspot.com/feeds/posts/default
 http://connorhindley.com/rss.xml
 http://conway.rutgers.edu/~ccshan/wiki/blog/index.atom
 http://conway.rutgers.edu/~ccshan/wiki/blog/index.rss
+coreyblogs.com/feed/
 http://cosarara.me/blog/atom.xml
 http://cowlark.com/feed.rss
 http://crazyapplerumors.com/feed/
@@ -525,6 +526,7 @@ http://moskitohero.com/index.xml
 http://mporcius.blogspot.com/atom.xml
 http://mpt.mirror.theinfo.org/xml/rss.xml
 http://mrjoy.com/index.xml
+https://mrmr.bearblog.dev/feed
 http://mrzepczynski.blogspot.com/feeds/posts/default
 http://msinilo.pl/blog2/index.xml
 http://muratbuffalo.blogspot.com/atom.xml
@@ -670,6 +672,7 @@ http://superkuh.com/blog/rss.xml
 http://susan-stepney.blogspot.com/atom.xml
 http://sustainsubstance.org/feeds/all.atom.xml
 http://sweepingthenation.blogspot.com/atom.xml
+https://sylvia.studio/rss.xml
 http://tal.forum2.org/xml/rss
 http://talesofthegrotesqueanddungeonesque.blogspot.com/atom.xml
 http://tandlemanbeerblog.blogspot.com/atom.xml
@@ -33879,8 +33882,7 @@ https://sylvania.bearblog.dev/feed/
 https://sylverstudios.dev/feed.xml
 https://sylvia-dev.bearblog.dev/feed/
 https://sylvia.bearblog.dev/feed/
-https://sylvia.buzz/feed
-https://sylvia.studio/feed.xml
+https://sylvia.studio/rss.xml
 https://sylvianvista.com/feed/
 https://sylvie.fyi/index.xml
 https://symbolsandsecrets.london/feed/
